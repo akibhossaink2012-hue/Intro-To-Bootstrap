@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Bootstrap Grid System</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+    <style>
+
+        .col {
+            text-align: center;
+            border: 2px solid red;
+            padding: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .col:nth-child(1) {
+
+            background-color: #d4edda;
+
+        }
+
+        .col:nth-child(2) {
+
+            background-color: #cce5ff;
+
+        }
+
+        .col:nth-child(3) {
+
+            background-color: #fff3cd;
+
+        }
+
+        .col:hover {
+
+            transform: scale(1.05);
+            background-color: #ee3f4d;
+        }
+    </style>
+</head>
+
+<body>
+    <h3 class="text-center">Equal width column grid</h3>
+
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                column 1
+            </div>
+            <div class="col">
+                column 2
+            </div>
+            <div class="col">
+                column 3
+            </div>
+        </div>
+    </div>
+</body>
+</html>
